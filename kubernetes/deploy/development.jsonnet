@@ -14,7 +14,7 @@ function(gcpProject='') argocd.newFrontierApp(
   'development',
   import '../jsonnet/development/config.libsonnet',
   app.repoURL,
-  // Development follows the frontier-dev branch, not releases. AI Dev pushes
+  // Development follows the frontier-dev branch, not releases. You push
   // there, and .github/workflows/sync-frontier-dev.yaml merges main into it
   // after every merge to main. .github/workflows/deploy-dev.yaml pushes the
   // image under each frontier-dev commit sha.

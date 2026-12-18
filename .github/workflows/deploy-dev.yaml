@@ -5,7 +5,7 @@ name: Deploy to Dev
 # commit sha it resolved to main.jsonnet as imageTag, so the image is all this
 # workflow has to provide; ArgoCD does the deploy.
 #
-# AI Dev pushes to frontier-dev with an App token, which fires the push trigger.
+# A push to frontier-dev fires the push trigger.
 # sync-frontier-dev.yaml merges with GITHUB_TOKEN, which raises no push event,
 # so it dispatches this workflow instead and finds runs by this file name.
 #
